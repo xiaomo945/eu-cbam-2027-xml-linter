@@ -1,5 +1,7 @@
 # EU CBAM 2026/1740 XML & CN/TARIC Linter
 
+![EU CBAM 2026/1740 XML and CN/TARIC Linter banner](media/banner.png)
+
 Validate **EU Carbon Border Adjustment Mechanism (CBAM)** Definitive Registry XML reports against **Commission Implementing Regulation (EU) 2026/1740** and **Reg (EU) 2023/956** locally inside VS Code. Zero supplier XML or emission data leaves your machine.
 
 ## Local Rules ($0, Zero Upload)
