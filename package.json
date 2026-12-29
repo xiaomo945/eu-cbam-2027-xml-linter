@@ -1,0 +1,46 @@
+{
+  "name": "eu-cbam-2027-xml-linter",
+  "displayName": "EU CBAM 2026/1740 XML & CN/TARIC Linter",
+  "description": "Free local EU CBAM Definitive Registry XML linter (Reg 2026/1740): checks EORI, deprecated pre-markup nodes, BaseSpecificEmbeddedEmissions, 8/10-digit CN/TARIC & 50t threshold.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/eu-cbam-2027-xml-linter.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/eu-cbam-xml-validator/?utm_source=vscode_mkt&utm_medium=ext&utm_campaign=eu_cbam_2027",
+  "icon": "media/icon.png",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Linters", "Other"],
+  "keywords": ["cbam", "eu-cbam", "2026-1740", "carbon-border", "eori", "cn-code", "taric", "xml-validator", "sarif", "eu-compliance"],
+  "activationEvents": [
+    "onCommand:euCbam.scanWorkspace",
+    "onCommand:euCbam.exportSarif",
+    "onCommand:euCbam.openWebTool",
+    "onCommand:euCbam.openUpgrade",
+    "onCommand:euCbam.copyExpenseNote",
+    "onView:euCbamView",
+    "onLanguage:xml"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/cbam.test.mjs",
+    "package": "node scripts/build-vsix.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [{ "id": "eu-cbam-2027-xml-linter", "title": "EU CBAM XML", "icon": "media/sidebar-icon.svg" }]
+    },
+    "views": {
+      "eu-cbam-2027-xml-linter": [{ "id": "euCbamView", "name": "Reg 2026/1740 Preflight" }]
+    },
+    "commands": [
+      { "command": "euCbam.scanWorkspace", "title": "EU CBAM: Lint XML Locally (Zero Upload)" },
+      { "command": "euCbam.exportSarif", "title": "EU CBAM: Export SARIF 2.1.0 Audit Report" },
+      { "command": "euCbam.openWebTool", "title": "EU CBAM: Open Interactive Web XML Validator" },
+      { "command": "euCbam.openUpgrade", "title": "EU CBAM: Unlock $9 30d Solo or $49 90d Team Pass" },
+      { "command": "euCbam.copyExpenseNote", "title": "EU CBAM: Copy 60s Manager Expense Note (EU VAT / Beleg)" }
+    ]
+  }
+}
