@@ -23,3 +23,7 @@ Validate **EU Carbon Border Adjustment Mechanism (CBAM)** Definitive Registry XM
 - **Key Claim & `mcp.json`**: `https://einvoice-api.tryouraitools.com/claim`
 
 > Technical XML conformance preflight only; not tax, customs, or legal advice.
+
+## Feedback & Reviews
+
+Found a real issue caught before CI or production? Please [leave a quick review on VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-cbam-2027-xml-linter&ssr=false#review-details) (or open a GitHub issue) so we can prioritize new checks.
