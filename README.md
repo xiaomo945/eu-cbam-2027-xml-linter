@@ -4,6 +4,11 @@
 
 **[Install from Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flyinghippo.eu-cbam-2027-xml-linter)** · Quick Open: `ext install flyinghippo.eu-cbam-2027-xml-linter`
 
+```bash
+code --install-extension flyinghippo.eu-cbam-2027-xml-linter
+```
+
+
 
 Validate **EU Carbon Border Adjustment Mechanism (CBAM)** Definitive Registry XML reports against **Commission Implementing Regulation (EU) 2026/1740** and **Reg (EU) 2023/956** locally inside VS Code. Zero supplier XML or emission data leaves your machine.
 
